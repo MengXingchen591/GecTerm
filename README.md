@@ -1,6 +1,6 @@
 # GecTerm
 
-> 一个为 ARM 开发板（GEC6818）自制的 Windows 串口终端： Zmodem 传输、 ANSI/VT100 解析、自带命令速查。
+> 一个为 ARM 开发板（GEC6818）自制的 Windows 串口终端：Zmodem 传输、ANSI/VT100 解析、自带命令速查。
 
 ![界面预览](docs/screenshot.png)
 
@@ -23,7 +23,7 @@ GecTerm 就是为这个场景写的：Zmodem 断点续传加 CRC 校验，进度
 
 ### 终端
 
--  ANSI/VT100 子集解析：16 色 SGR、`ESC[J` / `ESC[K`、光标上下左右移动与列定位
+- ANSI/VT100 子集解析：16 色 SGR、`ESC[J` / `ESC[K`、光标上下左右移动与列定位
 - 正确处理 `\b SP \b`（擦除一个字符）与纯 `\b`（仅左移）的语义差异
 - 无参 `ESC[J` 按标准实现为 ED0（擦到屏尾），不是清屏
 - 大块输出 30ms 合并刷屏，不卡界面
