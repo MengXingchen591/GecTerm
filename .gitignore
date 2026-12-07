@@ -1,0 +1,49 @@
+# 构建产物
+build/
+build_*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+rules.ninja
+Makefile
+GecTerm_autogen/
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# 可执行文件与运行库（发布走 Release 附件，不进仓库）
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+
+# 用户本地数据（程序首次运行会自动生成默认种子）
+code_snippets.json
+code_snippets_备份_*.json
+
+# 测试与临时文件
+test_terminal
+test_zmodem
+test_snippets
+*.log
+*.tmp
+frames/
+shots/
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.autosave
+*.pro.user
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
