@@ -54,7 +54,9 @@ GecTerm 就是为这个场景写的：Zmodem 断点续传加 CRC 校验，进度
 
 ### 直接使用（Windows）
 
-到 [Releases](../../releases) 下载 `GecTerm_v1.0.zip`，解压后**进入 `GecTerm` 文件夹**双击 `GecTerm.exe`。
+直接下载 [`GecTerm_v1.0.zip`](../../releases/download/v1.0/GecTerm_v1.0.zip)（17.5 MB），解压后**进入 `GecTerm` 文件夹**双击 `GecTerm.exe`。
+
+（也可以在 [Releases](../../releases) 页看到全部版本。）
 
 > 必须整个文件夹一起用，只拷 exe 会缺 Qt 运行库打不开。
 
